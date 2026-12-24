@@ -86,6 +86,11 @@ Git ignores `config.json`. For FireRedVAD, set `model_dir` to the `VAD`
 subdirectory of the public checkpoint, which holds both `cmvn.ark` and
 `model.pth.tar`.
 
+The separator checkpoint, `mel_band_roformer_kim_ft3_unwa.ckpt`, downloads
+automatically on the first run. If that fails, or before a multi-GPU or offline
+run, download it by following
+[Separator checkpoint](data_annotation/README.md#separator-checkpoint).
+
 **Voice tags.** Download the WavLM age/sex checkpoint with its
 `microsoft/wavlm-large` backbone, the Voxlect dialect checkpoint for your
 language, and PENN's `fcnf0++`. An offline run needs all of them cached.
